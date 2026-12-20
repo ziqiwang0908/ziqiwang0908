@@ -15,8 +15,8 @@ An M.S. student in Computer Science at **Rutgers University** 🎓. I build **re
 ### 📄 Selected work
 
 - **AURORA**: Attention-intended Dual Verification with Adaptive Rollback for LLM Agents · *IROS 2026* · [Paper](https://ziqiwang0908.github.io/files/papers/AURORA_IROS2026.pdf) · [Code](https://github.com/ziqiwang0908/AURORA)
+- **Trust or Abstain? A Self-Aware RAG Approach** · *ICLR 2027* · [Paper](https://ziqiwang0908.github.io/files/papers/SABER.pdf) · [Code](https://github.com/xizhu1022/SABER)
 - **RAGRouter-Bench**: A Dataset and Benchmark for Adaptive RAG Routing · *Under review* · [Paper](https://ziqiwang0908.github.io/files/papers/RAGRouter-Bench.pdf) · [Code](https://github.com/ziqiwang0908/RAGRouter-Bench) · [Dataset](https://huggingface.co/datasets/Chaplain0908/RAGRouter) · [Leaderboard](https://huggingface.co/spaces/Chaplain0908/RAGRouter-Leaderboard)
-- **Trust or Abstain? A Self-Aware RAG Approach** · *Under review* · [Paper](https://ziqiwang0908.github.io/files/papers/SABER.pdf) · [Code](https://github.com/xizhu1022/SABER)
 
 ### 🛠️ My skills include
 
